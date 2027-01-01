@@ -1,0 +1,1788 @@
+{
+  "capabilities": [
+    {
+      "capability": "dev.ucp.common.ask",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.common.feed",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [
+        "common/feed",
+        "shopping/catalog_feed"
+      ],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.common.location.lookup",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {
+        "request": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/mcp.md:160",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/lookup.md:198",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/lookup.md:115",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/mcp.md:160",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/lookup.md:198",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/lookup.md:115",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No request contract change detected by the fixtures; platform and business can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        },
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/lookup.md:210",
+              "failures_under_head": [],
+              "fixture": "lookup.response.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/lookup.md:252",
+              "failures_under_head": [],
+              "fixture": "lookup.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/lookup.md:210",
+              "failures_under_head": [],
+              "fixture": "lookup.response.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/lookup.md:252",
+              "failures_under_head": [],
+              "fixture": "lookup.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No response contract change detected by the fixtures; business and platform can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.common.location.search",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {
+        "request": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/mcp.md:93",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/search.md:429",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/search.md:343",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/mcp.md:93",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/search.md:429",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/search.md:343",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No request contract change detected by the fixtures; platform and business can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        },
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/mcp.md:117",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/search.md:450",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/mcp.md:117",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/location/search.md:450",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No response contract change detected by the fixtures; business and platform can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.common.loyalty",
+      "changed_files": [
+        "common/types/message_error.json",
+        "shopping/cart.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.common.payment.ap2_mandate",
+      "changed_files": [
+        "common/types/message_error.json",
+        "food/checkout.json",
+        "lodging/booking.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.common.payment.authentication",
+      "changed_files": [
+        "common/types/message_error.json",
+        "food/checkout.json",
+        "lodging/booking.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.common.payment.split_payments",
+      "changed_files": [
+        "common/types/message_error.json",
+        "lodging/booking.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [
+        "common/payment_split_payments"
+      ],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.common.payment.terms",
+      "changed_files": [
+        "common/types/message_error.json",
+        "lodging/booking.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.food.checkout",
+      "changed_files": [
+        "common/types/message_error.json",
+        "food/checkout.json"
+      ],
+      "composed_extensions": [
+        "common/payment_ap2_mandate",
+        "common/payment_authentication",
+        "food/fulfillment",
+        "food/tip"
+      ],
+      "direct_change": true,
+      "directions": {
+        "request": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: food_checkout_request_complete.json",
+              "failures_under_head": [],
+              "fixture": "complete.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: food_checkout_request_create.json",
+              "failures_under_head": [],
+              "fixture": "create.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: food_checkout_request_update.json",
+              "failures_under_head": [],
+              "fixture": "update.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: food_checkout_request_complete.json",
+              "failures_under_head": [],
+              "fixture": "complete.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: food_checkout_request_create.json",
+              "failures_under_head": [],
+              "fixture": "create.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: food_checkout_request_update.json",
+              "failures_under_head": [],
+              "fixture": "update.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No request contract change detected by the fixtures; platform and business can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        },
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/food/checkout/index.md:488",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/food/checkout/index.md:594",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/food/checkout/mcp.md:813",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-004.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: food_checkout_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/food/checkout/index.md:488",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/food/checkout/index.md:594",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/food/extensions/fulfillment.md:737",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-004.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: food_checkout_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "New business payload fails the old schema, but old business payload passes the new schema: platform must upgrade first.",
+          "status": "breaking_for_new_sender",
+          "upgrade_first": [
+            "platform"
+          ]
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.food.fulfillment",
+      "changed_files": [
+        "common/types/message_error.json",
+        "food/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.food.tip",
+      "changed_files": [
+        "common/types/message_error.json",
+        "food/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.lodging.booking",
+      "changed_files": [
+        "common/types/message_error.json",
+        "lodging/booking.json"
+      ],
+      "composed_extensions": [
+        "common/payment_ap2_mandate",
+        "common/payment_authentication",
+        "common/payment_split_payments",
+        "common/payment_terms",
+        "lodging/policy_cancellation"
+      ],
+      "direct_change": true,
+      "directions": {
+        "request": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: lodging_booking_request_complete.json",
+              "failures_under_head": [],
+              "fixture": "complete.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: lodging_booking_request_create.json",
+              "failures_under_head": [],
+              "fixture": "create.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: lodging_booking_request_update.json",
+              "failures_under_head": [],
+              "fixture": "update.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: lodging_booking_request_complete.json",
+              "failures_under_head": [],
+              "fixture": "complete.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: lodging_booking_request_create.json",
+              "failures_under_head": [],
+              "fixture": "create.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: lodging_booking_request_update.json",
+              "failures_under_head": [],
+              "fixture": "update.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No request contract change detected by the fixtures; platform and business can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        },
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/lodging/booking/mcp.md:901",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/lodging/extensions/cancellation-policy.md:141",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/lodging/booking/mcp.md:469",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-004.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: lodging_booking_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/lodging/booking/mcp.md:892",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/lodging/extensions/cancellation-policy.md:141",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/lodging/booking/mcp.md:460",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-004.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: lodging_booking_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "New business payload fails the old schema, but old business payload passes the new schema: platform must upgrade first.",
+          "status": "breaking_for_new_sender",
+          "upgrade_first": [
+            "platform"
+          ]
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.lodging.policy.cancellation",
+      "changed_files": [
+        "common/types/message_error.json",
+        "lodging/booking.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.shopping.buyer_consent",
+      "changed_files": [
+        "common/types/message_error.json",
+        "shopping/cart.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.shopping.cart",
+      "changed_files": [
+        "common/types/message_error.json",
+        "shopping/cart.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [
+        "common/loyalty",
+        "shopping/buyer_consent",
+        "shopping/discount",
+        "shopping/policy_return",
+        "shopping/purchase_options"
+      ],
+      "direct_change": true,
+      "directions": {
+        "request": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_cart_request_create.json",
+              "failures_under_head": [],
+              "fixture": "create.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_cart_request_update.json",
+              "failures_under_head": [],
+              "fixture": "update.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_cart_request_create.json",
+              "failures_under_head": [],
+              "fixture": "create.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_cart_request_update.json",
+              "failures_under_head": [],
+              "fixture": "update.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No request contract change detected by the fixtures; platform and business can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        },
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/rest.md:257",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/errors-rest.md:657",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/extensions/loyalty.md:440",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/cart/mcp.md:548",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/cart/mcp.md:170",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-004.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_cart_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/rest.md:257",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/errors-rest.md:657",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/extensions/loyalty.md:440",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/cart/mcp.md:548",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/cart/mcp.md:170",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-004.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_cart_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No response contract change detected by the fixtures; business and platform can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.shopping.catalog.feed",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.shopping.catalog.lookup",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [
+        "common/loyalty",
+        "shopping/fulfillment",
+        "shopping/policy_return",
+        "shopping/purchase_options"
+      ],
+      "direct_change": false,
+      "directions": {
+        "request": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:475",
+              "failures_under_head": [],
+              "fixture": "get_product.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_catalog_lookup_request_get_product.json",
+              "failures_under_head": [],
+              "fixture": "get_product.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/rest.md:300",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:285",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:475",
+              "failures_under_head": [],
+              "fixture": "get_product.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_catalog_lookup_request_get_product.json",
+              "failures_under_head": [],
+              "fixture": "get_product.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/rest.md:300",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:285",
+              "failures_under_head": [],
+              "fixture": "lookup.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No request contract change detected by the fixtures; platform and business can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        },
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/index.md:149",
+              "failures_under_head": [],
+              "fixture": "get_product.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_catalog_lookup_response_get_product.json",
+              "failures_under_head": [],
+              "fixture": "get_product.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:745",
+              "failures_under_head": [],
+              "fixture": "lookup.response.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/rest.md:228",
+              "failures_under_head": [],
+              "fixture": "lookup.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/index.md:149",
+              "failures_under_head": [],
+              "fixture": "get_product.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_catalog_lookup_response_get_product.json",
+              "failures_under_head": [],
+              "fixture": "get_product.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:745",
+              "failures_under_head": [],
+              "fixture": "lookup.response.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/rest.md:228",
+              "failures_under_head": [],
+              "fixture": "lookup.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No response contract change detected by the fixtures; business and platform can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.shopping.catalog.recommendations",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [
+        "shopping/catalog_recommendations"
+      ],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.shopping.catalog.search",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [
+        "common/loyalty",
+        "shopping/catalog_recommendations",
+        "shopping/fulfillment",
+        "shopping/policy_return",
+        "shopping/purchase_options"
+      ],
+      "direct_change": false,
+      "directions": {
+        "request": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/search.md:76",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:68",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:125",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/search.md:76",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:68",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:125",
+              "failures_under_head": [],
+              "fixture": "search.request.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No request contract change detected by the fixtures; platform and business can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        },
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/overview/index.md:3393",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/extensions/recommendations.md:397",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:163",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/overview/index.md:3384",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/extensions/recommendations.md:397",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/catalog/mcp.md:163",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No response contract change detected by the fixtures; business and platform can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.shopping.checkout",
+      "changed_files": [
+        "common/types/message_error.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [
+        "common/loyalty",
+        "common/payment_ap2_mandate",
+        "common/payment_authentication",
+        "common/payment_split_payments",
+        "common/payment_terms",
+        "shopping/buyer_consent",
+        "shopping/discount",
+        "shopping/fulfillment",
+        "shopping/policy_return",
+        "shopping/purchase_options"
+      ],
+      "direct_change": true,
+      "directions": {
+        "request": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_checkout_request_complete.json",
+              "failures_under_head": [],
+              "fixture": "complete.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_checkout_request_create.json",
+              "failures_under_head": [],
+              "fixture": "create.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_checkout_request_update.json",
+              "failures_under_head": [],
+              "fixture": "update.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_checkout_request_complete.json",
+              "failures_under_head": [],
+              "fixture": "complete.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_checkout_request_create.json",
+              "failures_under_head": [],
+              "fixture": "create.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_checkout_request_update.json",
+              "failures_under_head": [],
+              "fixture": "update.request.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No request contract change detected by the fixtures; platform and business can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        },
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/errors-rest.md:322",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/errors-rest.md:733",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/rest.md:479",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/identity-linking/index.md:1276",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/checkout/index.md:317",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/overview/index.md:2062",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-004.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_checkout_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/errors-rest.md:322",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/errors-rest.md:733",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "transcript: reference/transcripts/rest.md:479",
+              "failures_under_head": [],
+              "fixture": "create.response.transcript-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/common/identity-linking/index.md:1276",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/overview/index.md:2062",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/payment/extensions/terms.md:497",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-004.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "fail",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_checkout_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "fail",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "New business payload fails the old schema, but old business payload passes the new schema: platform must upgrade first.",
+          "status": "breaking_for_new_sender",
+          "upgrade_first": [
+            "platform"
+          ]
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.shopping.discount",
+      "changed_files": [
+        "common/types/message_error.json",
+        "shopping/cart.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.shopping.fulfillment",
+      "changed_files": [
+        "common/types/message_error.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [
+        "shopping/fulfillment"
+      ],
+      "direct_change": false,
+      "directions": {}
+    },
+    {
+      "capability": "dev.ucp.shopping.order",
+      "changed_files": [
+        "common/types/message_error.json"
+      ],
+      "composed_extensions": [
+        "common/payment_terms",
+        "shopping/policy_return",
+        "shopping/purchase_options"
+      ],
+      "direct_change": false,
+      "directions": {
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/order/index.md:501",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/order/index.md:332",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_order_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/order/index.md:501",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/order/index.md:332",
+              "failures_under_head": [],
+              "fixture": "read.response.doc-003.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_order_response.json",
+              "failures_under_head": [],
+              "fixture": "read.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No response contract change detected by the fixtures; business and platform can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.shopping.policy.return",
+      "changed_files": [
+        "common/types/message_error.json",
+        "shopping/cart.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/extensions/return-policy.md:504",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_policy_return_response_search.json",
+              "failures_under_head": [],
+              "fixture": "search.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/extensions/return-policy.md:504",
+              "failures_under_head": [],
+              "fixture": "search.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_policy_return_response_search.json",
+              "failures_under_head": [],
+              "fixture": "search.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No response contract change detected by the fixtures; business and platform can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        }
+      }
+    },
+    {
+      "capability": "dev.ucp.shopping.purchase_options",
+      "changed_files": [
+        "common/types/message_error.json",
+        "shopping/cart.json",
+        "shopping/checkout.json"
+      ],
+      "composed_extensions": [],
+      "direct_change": false,
+      "directions": {
+        "response": {
+          "fixtures": [
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/extensions/purchase-options.md:717",
+              "failures_under_head": [],
+              "fixture": "get_product.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "base",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_purchase_options_response_get_product.json",
+              "failures_under_head": [],
+              "fixture": "get_product.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "doc: docs/specification/shopping/extensions/purchase-options.md:717",
+              "failures_under_head": [],
+              "fixture": "get_product.response.doc-002.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            },
+            {
+              "authored_at": "head",
+              "base_payload_base_schema": "pass",
+              "base_payload_head_schema": "pass",
+              "description": "scaffold: shopping_purchase_options_response_get_product.json",
+              "failures_under_head": [],
+              "fixture": "get_product.response.scaffold-001.json",
+              "head_payload_base_schema": "pass",
+              "head_payload_head_schema": "pass"
+            }
+          ],
+          "guidance": "No response contract change detected by the fixtures; business and platform can upgrade independently.",
+          "status": "compatible",
+          "upgrade_first": []
+        }
+      }
+    }
+  ],
+  "coverage": {
+    "capabilities_with_witnesses": [
+      "dev.ucp.common.location.lookup",
+      "dev.ucp.common.location.search",
+      "dev.ucp.food.checkout",
+      "dev.ucp.lodging.booking",
+      "dev.ucp.shopping.cart",
+      "dev.ucp.shopping.catalog.lookup",
+      "dev.ucp.shopping.catalog.search",
+      "dev.ucp.shopping.checkout",
+      "dev.ucp.shopping.order",
+      "dev.ucp.shopping.policy.return",
+      "dev.ucp.shopping.purchase_options"
+    ],
+    "capabilities_without_witnesses": [
+      "dev.ucp.common.ask",
+      "dev.ucp.common.feed",
+      "dev.ucp.common.loyalty",
+      "dev.ucp.common.payment.ap2_mandate",
+      "dev.ucp.common.payment.authentication",
+      "dev.ucp.common.payment.split_payments",
+      "dev.ucp.common.payment.terms",
+      "dev.ucp.food.fulfillment",
+      "dev.ucp.food.tip",
+      "dev.ucp.lodging.policy.cancellation",
+      "dev.ucp.shopping.buyer_consent",
+      "dev.ucp.shopping.catalog.feed",
+      "dev.ucp.shopping.catalog.recommendations",
+      "dev.ucp.shopping.discount",
+      "dev.ucp.shopping.fulfillment"
+    ],
+    "witnesses": 126
+  },
+  "diff": {
+    "added": [],
+    "modified": [
+      "common/types/message_error.json",
+      "food/checkout.json",
+      "lodging/booking.json",
+      "shopping/cart.json",
+      "shopping/checkout.json"
+    ],
+    "removed": []
+  },
+  "from": {
+    "commit": "9a1610216ce2572e04bab18d2f07b0fa8e1d69dc",
+    "version": "base"
+  },
+  "implementer_guidance": [
+    "dev.ucp.food.checkout: response: breaking_for_new_sender (platform). Keep base profile entries until all counterparties have upgraded to main.",
+    "dev.ucp.lodging.booking: response: breaking_for_new_sender (platform). Keep base profile entries until all counterparties have upgraded to main.",
+    "dev.ucp.shopping.checkout: response: breaking_for_new_sender (platform). Keep base profile entries until all counterparties have upgraded to main."
+  ],
+  "limitations": "Fixtures prove declared payloads' behavior under both snapshots; they cannot prove that no possible payload breaks. Implementers declare the versions they actually support.",
+  "schema": "ucp-compatibility-manifest/v0",
+  "to": {
+    "commit": "2bd52805a24a886586b0e567c7625dbca665f952",
+    "version": "main"
+  }
+}
