@@ -288,6 +288,7 @@ jobs:
           UCP_SCHEMA_VERSION: ${{ steps.target.outputs.ucp_schema_version }}
           OPEN_ROLLING_PR: ${{ steps.target.outputs.open_rolling_pr }}
           HAS_CHANGES: ${{ steps.codegen.outputs.has_changes }}
+          PAYLOAD_MANIFEST: ${{ github.event.client_payload.compatibility_manifest && toJSON(github.event.client_payload.compatibility_manifest) || '' }}
         run: |
           set -euo pipefail
           if [ "$HAS_CHANGES" != "true" ]; then
@@ -306,7 +307,13 @@ jobs:
           CHANNEL="release"; if [ "$UCP_REF" = "main" ]; then CHANNEL="draft"; fi
           SHORT_SHA="${NEW_SHA:0:7}"
           ROLLING_BRANCH="chore/sync-models-${UCP_REF/\//-}"
+          if [ -n "${PAYLOAD_MANIFEST:-}" ]; then
+            printf '%s\n' "$PAYLOAD_MANIFEST" | jq . > src/ucp_sdk/compatibility-manifest.json
+          fi
           git add -- ucp-lock.json src/ucp_sdk/openapi.json src/ucp_sdk/models/schemas
+          if [ -f src/ucp_sdk/compatibility-manifest.json ]; then
+            git add -- src/ucp_sdk/compatibility-manifest.json
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore(models): sync UCP schemas to ${SHORT_SHA}"
           git push --force "https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}.git" "HEAD:refs/heads/${ROLLING_BRANCH}"
@@ -318,6 +325,21 @@ jobs:
             "- **UCP Ref**: \`${UCP_REF}\`" \
             "- **UCP Commit**: [\`${SHORT_SHA}\`](https://github.com/Erbaz/ucp/commit/${NEW_SHA}) ([compare](https://github.com/Erbaz/ucp/compare/${OLD_SHA}...${NEW_SHA}))" \
             "- **ucp-schema CLI**: \`v${UCP_SCHEMA_VERSION}\`")"
+          if [ -n "${PAYLOAD_MANIFEST:-}" ]; then
+            COMPAT_SECTION="$(printf '%s\n' "$PAYLOAD_MANIFEST" | jq -r '
+              [.capabilities[]
+               | select(.directions | to_entries
+                   | any(.value.fixtures[]
+                       | (.base_payload_head_schema == "fail")
+                         or (.head_payload_base_schema == "fail")))
+               | "- `" + .capability + "`"] as $breaks |
+              ["", "### Compatibility manifest", "",
+               "Bundled at `src/ucp_sdk/compatibility-manifest.json`.", ""]
+               + (if ($breaks | length) > 0 then $breaks
+                  else ["- No directional breaks detected."] end)
+               | join("\n")')"
+            PR_BODY="${PR_BODY}${COMPAT_SECTION}"
+          fi
           EXISTING_PR="$(gh pr list --repo "$REPOSITORY" --state open --base "$UCP_REF" \
             --head "$ROLLING_BRANCH" --json number --jq '.[0].number // empty')"
           if [ -n "$EXISTING_PR" ]; then
