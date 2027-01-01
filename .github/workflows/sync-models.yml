@@ -76,12 +76,16 @@ jobs:
           if [ "$EVENT_NAME" = "repository_dispatch" ]; then UCP_REF="${PAYLOAD_REF:-main}"; fi
           if [ "$UCP_REF" = "main" ]; then
             printf 'refs=["main"]\nhas_refs=true\n' >> "$GITHUB_OUTPUT"
-          elif [[ "$UCP_REF" =~ ^release/([0-9]{4}-[0-9]{2}-[0-9]{2})$ ]] && valid_date "${BASH_REMATCH[1]}"; then
-            if (( 10#${BASH_REMATCH[1]//-/} < 20260825 )); then
+          elif [[ "$UCP_REF" =~ ^release/([0-9]{4}-[0-9]{2}-[0-9]{2})$ ]]; then
+            RELEASE_DATE="${BASH_REMATCH[1]}"
+            if valid_date "$RELEASE_DATE" && (( 10#${RELEASE_DATE//-/} >= 20260825 )); then
+              printf 'refs=%s\nhas_refs=true\n' "$(jq -cn --arg r "$UCP_REF" '[$r]')" >> "$GITHUB_OUTPUT"
+            elif valid_date "$RELEASE_DATE"; then
               echo "::notice::Skipping legacy release branch ${UCP_REF}"
               printf 'refs=[]\nhas_refs=false\n' >> "$GITHUB_OUTPUT"
             else
-              printf 'refs=%s\nhas_refs=true\n' "$(jq -cn --arg r "$UCP_REF" '[$r]')" >> "$GITHUB_OUTPUT"
+              echo "::error::Unsupported ucp_ref '${UCP_REF}' (expected main or valid release/YYYY-MM-DD)"
+              exit 1
             fi
           else
             echo "::error::Unsupported ucp_ref '${UCP_REF}' (expected main or valid release/YYYY-MM-DD)"
