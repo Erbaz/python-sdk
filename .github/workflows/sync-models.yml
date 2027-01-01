@@ -130,7 +130,7 @@ jobs:
           elif [ "$EVENT_NAME" = "workflow_dispatch" ]; then REQUESTED_SHA="${INPUT_SHA:-}"; FORCE="${FORCE_RESYNC:-false}"; fi
           echo "force_resync=${FORCE}" >> "$GITHUB_OUTPUT"
 
-          UCP_REMOTE="${UCP_REMOTE_URL:-https://github.com/Universal-Commerce-Protocol/ucp.git}"
+          UCP_REMOTE="${UCP_REMOTE_URL:-https://github.com/Erbaz/ucp.git}"
           if [[ "$UCP_REF" == release/* ]] && ! git show-ref --verify --quiet "refs/remotes/origin/${UCP_REF}"; then
             SPEC_DATE="${UCP_REF#release/}"
             MISSING_SHA="${REQUESTED_SHA:-$(git ls-remote --exit-code "$UCP_REMOTE" "refs/heads/${UCP_REF}" | awk '{print $1}')}"
@@ -180,7 +180,7 @@ jobs:
           printf 'old_sha=%s\nnew_sha=%s\nucp_schema_version=%s\n' "$OLD_SHA" "$NEW_SHA" "$UCP_SCHEMA_VERSION" >> "$GITHUB_OUTPUT"
 
           git -C "$RUNNER_TEMP/ucp-spec" cat-file -e "${NEW_SHA}^{commit}" 2>/dev/null \
-            || { echo "::error::ucp_sha '${NEW_SHA}' does not exist in Universal-Commerce-Protocol/ucp"; exit 1; }
+            || { echo "::error::ucp_sha '${NEW_SHA}' does not exist in Erbaz/ucp"; exit 1; }
           git -C "$RUNNER_TEMP/ucp-spec" merge-base --is-ancestor "$NEW_SHA" "origin/${UCP_REF}" \
             || { echo "::error::ucp_sha '${NEW_SHA}' is not an ancestor of origin/${UCP_REF}"; exit 1; }
 
@@ -313,10 +313,10 @@ jobs:
 
           PR_TITLE="chore(models): sync UCP schemas to ${SHORT_SHA}"
           PR_BODY="$(printf '%s\n' \
-            "Automated Stage 1 schema model sync from \`Universal-Commerce-Protocol/ucp\`." "" \
+            "Automated Stage 1 schema model sync from \`Erbaz/ucp\`." "" \
             "- **Channel**: \`${CHANNEL}\`" \
             "- **UCP Ref**: \`${UCP_REF}\`" \
-            "- **UCP Commit**: [\`${SHORT_SHA}\`](https://github.com/Universal-Commerce-Protocol/ucp/commit/${NEW_SHA}) ([compare](https://github.com/Universal-Commerce-Protocol/ucp/compare/${OLD_SHA}...${NEW_SHA}))" \
+            "- **UCP Commit**: [\`${SHORT_SHA}\`](https://github.com/Erbaz/ucp/commit/${NEW_SHA}) ([compare](https://github.com/Erbaz/ucp/compare/${OLD_SHA}...${NEW_SHA}))" \
             "- **ucp-schema CLI**: \`v${UCP_SCHEMA_VERSION}\`")"
           EXISTING_PR="$(gh pr list --repo "$REPOSITORY" --state open --base "$UCP_REF" \
             --head "$ROLLING_BRANCH" --json number --jq '.[0].number // empty')"
@@ -337,7 +337,7 @@ jobs:
         run: |
           set -euo pipefail
           if [ "$UCP_SHA" = "HEAD" ]; then
-            RESOLVED_HEAD="$(git ls-remote "${UCP_REMOTE_URL:-https://github.com/Universal-Commerce-Protocol/ucp.git}" "refs/heads/${UCP_REF}" 2>/dev/null | awk '{print $1}' || true)"
+            RESOLVED_HEAD="$(git ls-remote "${UCP_REMOTE_URL:-https://github.com/Erbaz/ucp.git}" "refs/heads/${UCP_REF}" 2>/dev/null | awk '{print $1}' || true)"
             if [[ "$RESOLVED_HEAD" =~ ^[0-9a-f]{40}$ ]]; then UCP_SHA="$RESOLVED_HEAD"; fi
           fi
           gh label create "codegen-sync-failure" --repo "$REPOSITORY" --color "b60205" \
